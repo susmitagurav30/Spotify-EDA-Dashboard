@@ -30,4 +30,4 @@ This project performs Exploratory Data Analysis (EDA) on a Spotify Songs dataset
 
 ```bash
 pip install -r requirements.txt
-streamlit run dashboard.py
+python -m streamlit run dashboard.py 
